@@ -7,6 +7,7 @@ Repositorio académico con ejercicios y proyectos desarrollados durante el estud
 | Carpeta | Tema |
 |---|---|
 | [01-introduccion-arboles](./01-introduccion-arboles/) | Introducción a árboles y actividades iniciales. |
+| [2-PropiedadesArboles](./2-PropiedadesArboles/) | Ejercicios de propiedades y métricas de árboles. |
 | [05_BST_Explicada](./05_BST_Explicada/) | Árboles binarios de búsqueda (BST), con material explicativo. |
 | [06-RetoCatalogoInteligente_BST](./06-RetoCatalogoInteligente_BST/) | Reto de catálogo inteligente basado en BST. |
 | [07-Recorridos de árboles](./07-Recorridos%20de%20%C3%A1rboles/) | Recorridos de estructuras arbóreas. |
